@@ -3,3 +3,4 @@
 - Hostname lookup: `socket.gethostbyaddr() -> [primary, ...aliases, ...addresses]`: `socket.herror`
 - DNS lookup: `socket.getaddrinfo(hostname, None, socket.AF_UNSPEC)`: `socket.gaierror`, address is 5th in the tuple
 - Checking open ports: zd6 & zd7 in lab1
+- Receiving data from server: `sock.recv(1024)`
