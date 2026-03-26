@@ -10,4 +10,4 @@ VOLUME ["/server"]
 EXPOSE 1-65535
 
 # Default command
-CMD ["python"]
+CMD ["bash"]
