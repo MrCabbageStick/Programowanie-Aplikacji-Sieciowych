@@ -49,7 +49,7 @@ def check_msgB_syntax(txt):
             return "BAD_SYNTAX"
 
 
-HOST = '127.0.0.1'
+HOST = '0.0.0.0'
 PORT = 2911
 
 sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)

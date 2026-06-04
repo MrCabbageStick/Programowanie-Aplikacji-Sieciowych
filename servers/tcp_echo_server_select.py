@@ -3,7 +3,7 @@
 import socket, select
 from time import gmtime, strftime
 
-HOST = '127.0.0.1'
+HOST = '0.0.0.0'
 PORT = 2900
 
 connected_clients_sockets = []
